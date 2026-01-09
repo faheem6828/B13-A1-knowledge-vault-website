@@ -1,5 +1,11 @@
-body{
-    margin: 2px 15px 2px 15px;
+* {
+  font-family: Inter;
+  margin: 0px;
+  border:none;
+}
+
+header {
+  margin: 15px;
 }
 
 #nav-bar {
@@ -7,25 +13,33 @@ body{
   justify-content: space-around;
   align-items: center;
 }
-#nav-list ul{
-    display: flex;
-    list-style: none;
-    justify-content: space-evenly;
-    align-items: center;
-    text-decoration: none;
-    width: 100%;
+#nav-list ul {
+  display: flex;
+  list-style: none;
+  justify-content: space-evenly;
+  align-items: center;
+  text-decoration: none;
+  width: 100%;
 }
-li a{
-    text-decoration: none;
-    color: black;
-    width: 100%;
-    padding: 1.5em;
+li a {
+  text-decoration: none;
+  color: black;
+  width: 100%;
+  padding: 1.5em;
+}
+button {
+  background-color: rgb(70, 145, 101);
+  color: white;
+  border: none;
+  height: 30px;
+  width: 120px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: rgb(46, 92, 65);
+}
 
-}
-button{
-    background-color: rgb(70, 145, 101);
-    color: white;
-    border: none;
-    height: 30px;
-    width: 120px;
+#structured-thinking {
+  color: rgb(235, 237, 238);
 }
